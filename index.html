@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta class="discription" content="Phonebook App using Javascript">
+    <title>PhoneBook App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Phone Book</h1>
+        <p>Manage your contacts easily</p>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="phone" placeholder="Phone Number" required>
+            </div>
+            <button type="submit" id="submitBtn">Add Contact</button>
+        </form>
+
+        <hr>
+
+        <div id="contactList" class="contact-list">
+            <p class="loading">Loading contacts...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
